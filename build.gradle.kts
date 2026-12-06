@@ -51,8 +51,8 @@ kotlin {
     abiValidation()
 
     compilerOptions {
-        apiVersion = KotlinVersion.KOTLIN_2_4
-        languageVersion = KotlinVersion.KOTLIN_2_4
+        apiVersion = KotlinVersion.KOTLIN_2_5
+        languageVersion = KotlinVersion.KOTLIN_2_5
     }
 
     js {
@@ -84,11 +84,6 @@ kotlin {
         }
     }
 
-    androidNativeArm32()
-    androidNativeArm64()
-    androidNativeX64()
-    androidNativeX86()
-
     linuxArm64()
     linuxX64()
 
@@ -113,7 +108,6 @@ kotlin {
 //    @OptIn(ExperimentalWasmDsl::class)
 //    wasmWasi()
 
-    watchosArm32()
     watchosArm64()
     watchosDeviceArm64()
     watchosSimulatorArm64()
