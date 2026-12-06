@@ -20,29 +20,11 @@
  * SOFTWARE.
  */
 plugins {
-    id("com.gw2tb.base-conventions")
     `maven-publish`
     signing
 }
 
 publishing {
-    repositories {
-        val sonatypeBaseUrl: String? by project
-        val sonatypeUsername: String? by project
-        val sonatypePassword: String? by project
-        val stagingRepositoryId: String? by project
-
-        if (sonatypeBaseUrl != null && sonatypeUsername != null && sonatypePassword != null && stagingRepositoryId != null) {
-            maven {
-                url = uri("$sonatypeBaseUrl/service/local/staging/deployByRepositoryId/$stagingRepositoryId/")
-
-                credentials {
-                    username = sonatypeUsername
-                    password = sonatypePassword
-                }
-            }
-        }
-    }
     publications.withType<MavenPublication>().configureEach {
         pom {
             name = project.name
@@ -79,8 +61,8 @@ signing {
     // Only require signing when publishing to a non-local maven repository
     setRequired { gradle.taskGraph.allTasks.any { it is PublishToMavenRepository } }
 
-    val signingKey: String? by project
-    val signingPassword: String? by project
+    val signingKey: String? = providers.gradleProperty("signingKey").orNull
+    val signingPassword: String? = providers.gradleProperty("signingPassword").orNull
     useInMemoryPgpKeys(signingKey, signingPassword)
 
     sign(publishing.publications)
