@@ -3,7 +3,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green.svg?style=for-the-badge&label=License)](https://github.com/GW2Toolbelt/drf-api-client/blob/master/LICENSE)
 [![Maven Central](https://img.shields.io/maven-central/v/com.gw2tb.drf/drf-api-client.svg?style=for-the-badge&label=Maven%20Central)](https://maven-badges.herokuapp.com/maven-central/com.gw2tb.drf/drf-api-client)
 [![Documentation](https://img.shields.io/maven-central/v/com.gw2tb.drf/drf-api-client.svg?style=for-the-badge&label=Documentation&color=blue)](https://gw2toolbelt.github.io/drf-api-client/)
-![Kotlin](https://img.shields.io/badge/Kotlin-2%2E4-green.svg?style=for-the-badge&color=a97bff&logo=Kotlin)
+![Kotlin](https://img.shields.io/badge/Kotlin-2%2E5-green.svg?style=for-the-badge&color=a97bff&logo=Kotlin)
 ![Java](https://img.shields.io/badge/Java-11-green.svg?style=for-the-badge&color=b07219&logo=Java)
 
 A Kotlin Multiplatform library for working with the unofficial [Drop Research Facilities](https://drf.rs)
@@ -58,18 +58,17 @@ drfApiClient.subscribe(apiToken = "")
 The following [targets](https://kotlinlang.org/docs/multiplatform-dsl-reference.html#targets) are supported by this
 library:
 
-| Target platform                          | Target preset                                                                      |
-|------------------------------------------|------------------------------------------------------------------------------------|
-| Kotlin/JVM (can also be used on Android) | `jvm`                                                                              |
-| Kotlin/JS                                | `js`                                                                               |
-| Kotlin/Wasm                              | `wasmJs`                                                                           |
-| Android (Native)                         | `androidNativeArm32`, `androidNativeArm64`, `androidNativeX64`, `androidNativeX86` |
-| iOS                                      | `iosArm64`, `iosX64`, `iosSimulatorArm64`                                          |
-| watchOS                                  | `watchosArm32`, `watchosArm64`, `watchosDeviceArm64`, `watchosSimulatorArm64`      |
-| tvOS                                     | `tvosArm64`, `tvosSimulatorArm64`                                                  |
-| macOS                                    | `macosArm64`                                                                       |
-| Linux                                    | `linuxArm64`, `linuxX64`                                                           |
-| Windows                                  | `mingwX64`                                                                         |
+| Target platform                          | Target preset                                                 |
+|------------------------------------------|---------------------------------------------------------------|
+| Kotlin/JVM (can also be used on Android) | `jvm`                                                         |
+| Kotlin/JS                                | `js`                                                          |
+| Kotlin/Wasm                              | `wasmJs`                                                      |
+| iOS                                      | `iosArm64`, `iosX64`, `iosSimulatorArm64`                     |
+| watchOS                                  | `watchosArm64`, `watchosDeviceArm64`, `watchosSimulatorArm64` |
+| tvOS                                     | `tvosArm64`, `tvosSimulatorArm64`                             |
+| macOS                                    | `macosArm64`                                                  |
+| Linux                                    | `linuxArm64`, `linuxX64`                                      |
+| Windows                                  | `mingwX64`                                                    |
 
 
 ## Building from source
