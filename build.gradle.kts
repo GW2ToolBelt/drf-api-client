@@ -98,11 +98,9 @@ kotlin {
     tvosArm64()
     tvosSimulatorArm64()
 
-    @OptIn(ExperimentalWasmDsl::class)
     wasmJs {
         browser()
         nodejs()
-//        d8()
     }
 
 //    @OptIn(ExperimentalWasmDsl::class)
