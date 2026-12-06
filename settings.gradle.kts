@@ -34,6 +34,13 @@ plugins {
 rootProject.name = "drf-api-client"
 
 dependencyResolutionManagement {
+    // https://youtrack.jetbrains.com/projects/KT/issues/KT-55620/KJS-Gradle-plugin-doesnt-support-repositoriesMode
+    // repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
+
+    repositories {
+        mavenCentral()
+    }
+
     versionCatalogs {
         register("buildDeps") {
             from(files("./gradle/build.versions.toml"))
